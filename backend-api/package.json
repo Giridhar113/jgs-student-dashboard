@@ -1,0 +1,16 @@
+{
+  "name": "jgs-student-portal-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "seed": "node scripts/seed.mjs",
+    "check": "node --check api/health.js && node --check api/auth/login.js && node --check api/auth/me.js && node --check api/dashboard/student.js && node --check api/student/attendance.js && node --check api/student/marks.js && node --check api/student/fees.js && node --check api/student/payment.js && node --check api/student/notices.js && node --check api/student/id-card.js && node --check api/student/hall-ticket.js && node --check api/messages.js && node --check scripts/seed.mjs"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.12.0"
+  },
+  "devDependencies": {}
+}

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JGS Student Portal Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800;900&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/dashboard-v13.css">
+  <script src="js/auth-enhancements.js" defer></script>
+</head>
+<body>
+  <main class="login-shell">
+    <section class="login-brand">
+      <span class="brand-mark">J</span>
+      <div>
+        <p class="eyebrow">JGS Group of Institutes</p>
+        <h1>Student Portal</h1>
+        <p>Andheri East, Mumbai | AICTE Approved | Affiliated to University of Mumbai | AY 2025-26</p>
+      </div>
+      <ul class="benefit-list">
+        <li>Track attendance, marks, fees, and notices in one place</li>
+        <li>Download hall ticket and ID card when eligible</li>
+        <li>Message faculty for academic support</li>
+      </ul>
+    </section>
+    <section class="login-panel">
+      <article class="login-card">
+        <p class="eyebrow">Secure student access</p>
+        <h2>Sign in to continue</h2>
+        <p class="subtle">Use your roll number or registered mobile number.</p>
+        <form id="studentLoginForm" class="form-grid">
+          <div class="field">
+            <label for="studentIdentifier">Roll number or mobile number</label>
+            <input id="studentIdentifier" name="identifier" autocomplete="username" required>
+          </div>
+          <div class="field">
+            <label for="studentPassword">PIN / Password</label>
+            <div class="password-wrap">
+              <input id="studentPassword" name="password" type="password" autocomplete="current-password" required>
+              <button class="ghost-btn" id="togglePassword" type="button">Show</button>
+            </div>
+          </div>
+          <button class="ghost-btn" id="sendOtp" type="button">Send OTP</button>
+          <button class="primary-btn" type="submit">Login</button>
+          <p class="subtle" id="loginStatus" aria-live="polite"></p>
+        </form>
+        <p class="subtle login-examples">Use your assigned roll number, registered mobile number, or student email.</p>
+        <a class="back-link" href="https://jgs.edu.in/">Back to public website</a>
+      </article>
+    </section>
+  </main>
+  <script src="js/config.js"></script>
+  <script src="js/auth-client.js"></script>
+  <script src="js/pages/student-login.js"></script>
+</body>
+</html>
